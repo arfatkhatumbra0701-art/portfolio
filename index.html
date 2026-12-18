@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Arfat - Video Editor and MSc IT student at Gujarat University">
+    <title>Arfat | Video Editor</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">Arfat</a>
+            <nav>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#work">Work</a>
+                <a href="#education">Education</a>
+                <a href="#contact" class="nav-cta">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- HOME -->
+        <section class="hero section" id="home">
+            <div class="hero-content">
+                <div class="availability"><span class="status-dot"></span>Open to video editing work</div>
+                <p class="intro">Hi, I'm</p>
+                <h1>Arfat</h1>
+                <h2>Video Editor</h2>
+                <p class="hero-description">
+                    I turn raw footage into clear, well-paced videos. I'm also
+                    studying MSc IT at Gujarat University.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#work" class="primary-btn">See my work</a>
+                    <a href="#contact" class="secondary-btn">Contact me</a>
+                </div>
+            </div>
+
+            <!-- Editing timeline graphic -->
+            <div class="tl-panel" aria-hidden="true">
+                <div class="tl-head">
+                    <span class="tl-rec"></span>
+                    <span>Sequence 01</span>
+                    <span class="tl-time">00:00:24:12</span>
+                </div>
+                <div class="tl-ruler">
+                    <span>0s</span><span>10s</span><span>20s</span><span>30s</span><span>40s</span>
+                </div>
+                <div class="tl-tracks">
+                    <div class="tl-track"><i class="v1" style="left:0;width:26%"></i><i class="v2" style="left:27%;width:34%"></i><i class="v1" style="left:62%;width:30%"></i></div>
+                    <div class="tl-track"><i class="v3" style="left:8%;width:18%"></i><i class="v3" style="left:40%;width:22%"></i><i class="v3" style="left:70%;width:14%"></i></div>
+                    <div class="tl-track"><i class="a1" style="left:0;width:92%"></i></div>
+                    <div class="tl-track"><i class="a2" style="left:12%;width:40%"></i><i class="a2" style="left:58%;width:30%"></i></div>
+                    <div class="tl-playhead"></div>
+                </div>
+                <div class="tl-labels">
+                    <span>V1</span><span>V2</span><span>A1</span><span>A2</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ABOUT -->
+        <section class="section about-section" id="about">
+            <div class="section-heading">
+                <h2>About me</h2>
+            </div>
+
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>
+                        I'm a video editor who cares about pacing, story and clean
+                        cuts. I like taking a pile of clips and shaping it into
+                        something people want to watch to the end.
+                    </p>
+                    <p>
+                        I'm currently pursuing an MSc in Information Technology at
+                        Gujarat University, and I balance my studies with editing
+                        projects.
+                    </p>
+                    <!-- EDIT: add a line about the kind of videos you like to edit -->
+                </div>
+
+                <dl class="about-card">
+                    <div><dt>Role</dt><dd>Video Editor</dd></div>
+                    <div><dt>Studying</dt><dd>MSc Information Technology</dd></div>
+                    <div><dt>University</dt><dd>Gujarat University</dd></div>
+                    <div><dt>Location</dt><dd>Gujarat, India</dd></div>
+                </dl>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section class="section skills-section" id="skills">
+            <div class="section-heading">
+                <h2>Skills and tools</h2>
+                <p>Edit these tags to match the software you actually use.</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <h3>Editing</h3>
+                    <div class="skill-tags">
+                        <span>Adobe Premiere Pro</span><span>DaVinci Resolve</span><span>CapCut</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Motion and graphics</h3>
+                    <div class="skill-tags">
+                        <span>After Effects</span><span>Photoshop</span><span>Titles and captions</span>
+                    </div>
+                </div>
+
+                <div class="skill-card">
+                    <h3>Color and sound</h3>
+                    <div class="skill-tags">
+                        <span>Color correction</span><span>Color grading</span><span>Audio cleanup</span><span>Music sync</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- WORK -->
+        <section class="section projects-section" id="work">
+            <div class="section-heading">
+                <h2>Selected work</h2>
+                <p>Placeholders for now. Replace each card with your own video.</p>
+            </div>
+
+            <div class="projects-container">
+                <!-- EDIT: change the title, description, tags and the Watch link -->
+                <article class="project-card">
+                    <div class="project-thumb"><span>Add thumbnail</span></div>
+                    <p class="project-category">YouTube video</p>
+                    <h3>Project title</h3>
+                    <p>Describe the video in one or two lines: what it was for and what you did on it.</p>
+                    <div class="project-tech"><span>Premiere Pro</span><span>Color grading</span></div>
+                    <a href="#" class="watch-link">Watch video</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb"><span>Add thumbnail</span></div>
+                    <p class="project-category">Short-form reel</p>
+                    <h3>Project title</h3>
+                    <p>Describe the video in one or two lines: what it was for and what you did on it.</p>
+                    <div class="project-tech"><span>CapCut</span><span>Captions</span></div>
+                    <a href="#" class="watch-link">Watch video</a>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb"><span>Add thumbnail</span></div>
+                    <p class="project-category">Promo or ad</p>
+                    <h3>Project title</h3>
+                    <p>Describe the video in one or two lines: what it was for and what you did on it.</p>
+                    <div class="project-tech"><span>After Effects</span><span>Sound design</span></div>
+                    <a href="#" class="watch-link">Watch video</a>
+                </article>
+            </div>
+        </section>
+
+        <!-- EDUCATION -->
+        <section class="section education-section" id="education">
+            <div class="section-heading">
+                <h2>Education</h2>
+            </div>
+
+            <div class="edu-item">
+                <div class="edu-dot"></div>
+                <p class="edu-date">Currently pursuing</p>
+                <h3>Master of Science in Information Technology</h3>
+                <p class="university">Gujarat University, Ahmedabad, Gujarat</p>
+                <!-- EDIT: add your start year and expected graduation year -->
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section contact-section" id="contact">
+            <div class="contact-card">
+                <div class="contact-content">
+                    <h2>Have a video to edit?</h2>
+                    <p>Send me your footage and a short brief. I'll get back to you soon.</p>
+                    <!-- EDIT: put your real email in both places -->
+                    <a href="mailto:your@email.com" class="email-btn">your@email.com</a>
+                </div>
+
+                <div class="contact-details">
+                    <!-- EDIT: replace each # with your real profile link -->
+                    <a href="#"><small>Instagram</small><strong>@yourhandle</strong></a>
+                    <a href="#"><small>YouTube</small><strong>Your channel</strong></a>
+                    <a href="#"><small>LinkedIn</small><strong>Your name</strong></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-logo">Arfat</div>
+            <p>&copy; 2026 Arfat. Video Editor.</p>
+        </div>
+    </footer>
+</body>
+</html>
